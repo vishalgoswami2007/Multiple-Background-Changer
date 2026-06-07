@@ -1,0 +1,27 @@
+# Background Changer
+
+A simple project that changes the webpage background color using button clicks.
+
+## Features
+
+- Change Background Color
+- Multiple Color Options
+
+## Technologies Used
+
+- HTML
+- JavaScript
+
+## What I Learned
+
+- DOM Manipulation
+- Event Handling
+- Style Changes with JavaScript
+
+## Purpose
+
+This project was built to practice DOM selection and event listeners.
+
+## Project Status
+
+Completed ✅
